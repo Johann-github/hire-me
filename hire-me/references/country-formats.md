@@ -29,6 +29,12 @@ Detailed specifications for application formats by region/country.
 - Salary expectations and earliest start date frequently required
 - Reference numbers in subject line when provided
 
+**Apprenticeship applications (Archetype 1):**
+- Shorter CV is normal and expected (1 page)
+- Include: School, Praktikum, Hobbies/Interests, Volunteer work
+- Anlagen-Liste at end of cover letter: "Lebenslauf, Zeugnisse, Praktikumsbescheinigung"
+- School grades may be mentioned if relevant to the field
+
 ## Switzerland
 
 **Cover Letter:**
@@ -53,7 +59,7 @@ Detailed specifications for application formats by region/country.
 - Paper: US Letter (8.5 x 11 inch) for USA, A4 for Canada
 - Margins: 1 inch (2.54 cm) on all sides
 - Font: Arial, Calibri, or Times New Roman, 10-12pt
-- Structure: Header (name, contact) -> Date -> Recipient -> "Dear [Name]" -> 3-4 paragraphs -> "Sincerely," -> Name
+- Structure: Header (name, contact, LinkedIn) -> Date -> Recipient -> "Dear [Name]" -> 3-4 paragraphs -> "Sincerely," -> Name
 - Paragraphs: 1) Hook/interest, 2) Qualifications/experience, 3) Company connection, 4) Call to action
 - Length: ONE page
 - Language: English (Canada: possibly French for Quebec)
@@ -61,20 +67,22 @@ Detailed specifications for application formats by region/country.
 **Resume:**
 - NO photo
 - NO date of birth, age, marital status, nationality, gender
-- Header: Name, phone, email, LinkedIn, optionally city/state
+- Header: Name, phone, email, LinkedIn URL, optionally city/state
+- GitHub/portfolio URL for tech roles
+- Work authorization line: "Authorized to work in the United States" or "[Visa type]. Sponsorship [required/not required]."
 - Summary/Objective: 2-3 sentences at the top
-- Experience: Bullet points with action verbs + measurable results
-  ("Managed $2M budget", "Reduced cycle time by 15%")
+- Experience: Bullet points with action verbs + measurable results ("Managed $2M budget", "Reduced cycle time by 15%")
 - Skills: Prominent, potentially as separate section
 - Education: At the bottom (unless recent graduate)
 - Length: 1 page (max 2 with 10+ years experience)
 
 **Notes:**
-- ATS optimization (Applicant Tracking System) extremely important
+- ATS optimization extremely important
 - Incorporate keywords from job description
 - No references on the resume
-- "References available upon request" no longer recommended (omit entirely)
-- Visa/work authorization status may need mention
+- "References available upon request" no longer recommended (omit)
+- For international degrees: Add equivalency note (e.g., "B.Tech (equivalent to B.S.)")
+- Omit irrelevant language skills (German A2 irrelevant unless company has German operations)
 
 ## UK / Ireland
 
@@ -99,9 +107,8 @@ Detailed specifications for application formats by region/country.
 - Very formal tone
 - Structure: "Vous" (company) -> "Moi" (applicant) -> "Nous" (together)
 - Salutation: "Madame, Monsieur," or "Madame/Monsieur [Name],"
-- Closing: Formulaic politeness required!
+- Closing: Formulaic politeness required! This is cultural convention, not a cliché.
   e.g., "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."
-  This is NOT a cliché but a cultural convention in FR. Keep it.
 - Length: 1 page
 - Language: French (unless international company explicitly asks for EN)
 
@@ -139,8 +146,7 @@ Detailed specifications for application formats by region/country.
 - Europass CV popular (standardized EU format)
 - Photo: Common
 - Extensive personal data
-- Privacy statement at the bottom: "Autorizzo il trattamento dei miei dati personali
-  ai sensi del D.Lgs. 196/2003 e del GDPR (Regolamento UE 2016/679)"
+- Privacy statement at the bottom: "Autorizzo il trattamento dei miei dati personali ai sensi del D.Lgs. 196/2003 e del GDPR (Regolamento UE 2016/679)"
 - Length: 2-3 pages
 
 ## Netherlands
