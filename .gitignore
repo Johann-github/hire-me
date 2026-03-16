@@ -1,0 +1,15 @@
+# Applicant profile (contains personal data)
+profile.json
+
+# Generated application documents
+*.docx
+*.pdf
+!*.skill
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
