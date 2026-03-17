@@ -50,7 +50,7 @@ The skill recognizes five applicant types and adapts its strategy:
 ## Dependencies
 
 - **docx skill** (built-in): For creating all Word documents
-- **humanizer skill** (user skill): For rewriting all texts to sound human
+- [**humanizer skill**](https://github.com/blader/humanizer) (user skill): For rewriting all texts to sound human
 - **Canva** (optional, MCP server): If you choose Canva as creation tool
 
 ## Usage
